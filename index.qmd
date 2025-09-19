@@ -1,0 +1,18 @@
+---
+title: "Welcome"
+format: html
+---
+
+
+> Practical, reproducible notes for installing packages, downloading data, and analyzing single-cell datasets.
+
+
+:::{.callout-tip title="How to use this manual"}
+Use the search bar above to find topics like *Seurat*, *Bioconductor*, *feature plots*, *bulk RNA-seq*, etc.
+:::
+
+
+```{r}
+#| label: session
+#| echo: true
+sessionInfo()

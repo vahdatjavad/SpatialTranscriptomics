@@ -1,0 +1,12 @@
+---
+title: "Install R, Bioconductor, and common packages on macOS"
+date: 2025-09-19
+categories: [setup, R, Bioconductor]
+---
+
+
+## Install R and BiocManager
+```{r}
+install.packages("BiocManager")
+BiocManager::install(version = "3.21")
+BiocManager::install(c("SummarizedExperiment", "SingleCellExperiment"))

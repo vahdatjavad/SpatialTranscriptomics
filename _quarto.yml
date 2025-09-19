@@ -1,0 +1,21 @@
+title: "Bioinformatics Manual"
+format:
+  html:
+    theme: cosmo
+    toc: true
+website:
+  title: "Bioinformatics Manual"
+  navbar:
+    left:
+      - text: Home
+        href: index.qmd
+      - text: Tutorials
+        href: posts/
+      - text: About
+        href: about.qmd
+  search: true
+  page-navigation: true
+execute:
+  freeze: auto # cache pages until inputs change
+  warning: false
+  message: false
